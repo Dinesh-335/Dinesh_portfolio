@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DINESHKUMAR C | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Google Font --> 
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background:linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    
+}
+
+.navbar {
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.6rem;
+    background: linear-gradient(45deg, #00f5ff, #0066ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: 0.3s ease;
+}
+.navbar-brand:hover {
+    text-shadow: 0 0 10px #00f5ff;
+}
+.navbar-brand.active {
+    -webkit-text-fill-color: #ffffff;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 60px;
+    gap: 50px;
+}
+.hero-left {
+    flex: 2;
+}
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.highlight {
+    color: #00f5ff;
+}
+
+.btn-custom {
+    background: linear-gradient(45deg,#00f5ff,#0066ff);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    color: white;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.cert-header {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    margin-bottom: 20px;
+    
+}
+
+.card-custom {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s;
+    position: relative;
+}
+.card-custom:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,245,255,0.3);
+}
+
+.card-custom .icon-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    color: #00f5ff;
+    font-size: 1.3rem;
+    background: rgba(0,0,0,0.3);
+    border: none;
+    border-radius: 50%;
+    padding: 5px 8px;
+    transition: 0.3s;
+}
+.card-custom .icon-btn:hover {
+    background: #00f5ff;
+    color: #111;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    background: #111;
+}
+
+.progress-bar {
+    transition: width 1s ease-in-out;
+}
+
+/* Extra spacing for sections */
+.section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+/* Profile Card */
+.profile-card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    width: 100%;
+    max-width: 250px;
+    transition: 0.3s;
+}
+.profile-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #00f5ff;
+}
+.profile-card h4 {
+    font-weight: 700;
+}
+.profile-card p {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+.profile-card a {
+    color: #00f5ff;
+    font-size: 1.2rem;
+    margin: 0 8px;
+    transition: 0.3s;
+}
+.profile-card a:hover {
+    color: #ffffff;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" id="brandName" href="#">DINESHKUMAR C</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navmenu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero container section">
+<div class="hero-left">
+<h1>Hello, I'm <span class="highlight">DINESHKUMAR C</span></h1>
+<h4>IT  Engineering Student | CGPA: 8.25<br>
+    K S Rangasamy College Of Technology</h4>
+<p id="typing" class="mt-3"></p>
+<a href="CV_202602251502029.pdf" 
+   download="Dineshkumar_C_Resume.pdf" target="_blank"
+   class="btn btn-outline-info mt-3">
+   <i class="bi bi-download"></i> Download Resume
+</a>
+</div>
+
+<!-- Profile Card -->
+<div class="hero-right">
+<div class="profile-card">
+<img src="profile.png" alt="Dineshkumar C Profile">
+<h4>DINESHKUMAR C</h4>
+<p>IT Student</p>
+<div>
+<a href="mailto:dineshkumar.sekar2005@gmail.com" target="_blank"><i class="bi bi-envelope-fill"></i></a>
+<a href="https://www.linkedin.com/in/dineshkumar-c-2052a9292" target="_blank"><i class="bi bi-linkedin"></i></a>
+<a href="https://github.com/Dinesh-335" target="_blank"><i class="bi bi-github"></i></a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- About Me -->
+<section id="about" class="container section">
+<h2 class="section-title">About Me</h2>
+<div class="card-custom">
+<ul>
+<li>Passionate Information Technology student with strong interest in software development.</li>
+<li>Skilled in Java, MySQL, HTML, CSS, Bootstrap, and JavaScript.</li>
+<li>Quick learner who adapts easily to new technologies.</li>
+<li>Seeking an entry-level opportunity to grow as a software developer.</li>
+</ul>
+</div>
+</section>
+
+<!-- Career Objective -->
+<section id="career" class="container section">
+<h2 class="section-title">Career Objective</h2>
+<div class="card-custom">
+<p>To obtain a challenging position in the Information Technology field where I can apply my technical skills in
+programming, networking, and problem-solving, contribute to organizational growth, and continuously improve my
+knowledge in emerging technologies.
+</p>
+</div>
+</section>
+
+<!-- Education -->
+<section id="education" class="container section">
+<h2 class="section-title">Education</h2>
+<div class="card-custom">
+<h5>Bachelor of INFORMATION TECHNOLOGY</h5>
+<p>K S Rangasamy College of Technology</p>
+<p>CGPA: 8.25</p>
+<p>2023 - 2027</p>
+</div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="container section">
+<h2 class="section-title">Projects</h2>
+<div class="row g-4">
+<div class="col-md-4">
+<div class="card-custom">
+<h5>Ice cream Shop Management</h5>
+<p><strong>Tech:</strong> Java</p>
+<ul>
+<li>Built a menu-driven Java application for managing flavors, orders, bill generation, and stock
+maintenance.  Techniques Used: Core Java, Object-Oriented Programming (OOP), Scanner Class, Conditional
+Statements, Loops, Exception Handling.
+</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card-custom">
+<h5>Bike Showroom Website
+</h5>
+<p><strong>Tech:</strong> HTML, CSS</p>
+<ul>
+<li>Designed a static website to display bike models, features, prices, and contact details for a showroom.
+Techniques Used: HTML, CSS, Page Layout Design, Hyperlinks, Lists, Tables.
+</li><br>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card-custom">
+<h5>Automated Password Generator using UiPath (RPA)</h5>
+<p><strong>Tech:</strong> UIpath Studio</p>
+<ul>
+<li>Developed an RPA bot using UiPath to automatically generate secure passwords based on user names.
+Implemented string manipulation and random functions to ensure strong password policies.
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="container section">
+<h2 class="section-title">Technical Skills</h2>
+<div class="row text-center">
+<div class="col-md-2 card-custom m-2">HTML</div>
+<div class="col-md-2 card-custom m-2">CSS</div>
+<div class="col-md-2 card-custom m-2">Bootstrap</div>
+<div class="col-md-2 card-custom m-2">JavaScript</div>
+<div class="col-md-2 card-custom m-2">Java</div>
+<div class="col-md-2 card-custom m-2">MySQL</div>
+</div>
+</section>
+
+<!-- Certificates Section -->
+<section id="certificates" class="container section">
+<div class="cert-header">
+<h2 class="section-title ">Certificates</h2>
+
+</div>
+<div class="row g-4">
+<!-- Certificate Template -->
+<div class="col-md-4">
+  <div class="card-custom p-3">
+    <h5>Certificate 1</h5>
+
+    <!-- Eye Button -->
+    <button class="icon-btn" data-bs-toggle="modal" data-bs-target="#cert1Modal">
+      <i class="bi bi-eye"></i>
+    </button>
+
+    <div class="progress mt-2" style="height: 20px;">
+      <div class="progress-bar bg-info" style="width:100%">100%</div>
+    </div>
+  </div>
+</div>
+<div class="col-md-4">
+  <div class="card-custom p-3">
+    <h5>Certificate 2</h5>
+
+    <!-- Eye Button -->
+    <button class="icon-btn" data-bs-toggle="modal" data-bs-target="#cert1Modal2">
+      <i class="bi bi-eye"></i>
+    </button>
+
+    <div class="progress mt-2" style="height: 20px;">
+      <div class="progress-bar bg-info" style="width:100%">100%</div>
+    </div>
+  </div>
+</div><div class="col-md-4">
+  <div class="card-custom p-3">
+    <h5>Certificate 3</h5>
+
+    <!-- Eye Button -->
+    <button class="icon-btn" data-bs-toggle="modal" data-bs-target="#cert1Modal3">
+      <i class="bi bi-eye"></i>
+    </button>
+
+    <div class="progress mt-2" style="height: 20px;">
+      <div class="progress-bar bg-info" style="width:100%">100%</div>
+    </div>
+  </div>
+</div><div class="col-md-4">
+  <div class="card-custom p-3">
+    <h5>Certificate 4</h5>
+
+    <!-- Eye Button -->
+    <button class="icon-btn" data-bs-toggle="modal" data-bs-target="#cert1Modal4">
+      <i class="bi bi-eye"></i>
+    </button>
+
+    <div class="progress mt-2" style="height: 20px;">
+      <div class="progress-bar bg-info" style="width:100%">100%</div>
+    </div>
+  </div>
+</div><div class="col-md-4">
+  <div class="card-custom p-3">
+    <h5>Certificate 5</h5>
+
+    <!-- Eye Button -->
+    <button class="icon-btn" data-bs-toggle="modal" data-bs-target="#cert1Modal5">
+      <i class="bi bi-eye"></i>
+    </button>
+
+    <div class="progress mt-2" style="height: 20px;">
+      <div class="progress-bar bg-info" style="width:100%">100%</div>
+    </div>
+  </div>
+</div><div class="col-md-4">
+  <div class="card-custom p-3">
+    <h5>Certificate 6</h5>
+
+    <!-- Eye Button -->
+    <button class="icon-btn" data-bs-toggle="modal" data-bs-target="#cert1Modal6">
+      <i class="bi bi-eye"></i>
+    </button>
+
+    <div class="progress mt-2" style="height: 20px;">
+      <div class="progress-bar bg-info" style="width:100%">100%</div>
+    </div>
+  </div>
+</div><div class="col-md-4">
+  <div class="card-custom p-3">
+    <h5>Certificate 7</h5>
+
+    <!-- Eye Button -->
+    <button class="icon-btn" data-bs-toggle="modal" data-bs-target="#cert1Modal7">
+      <i class="bi bi-eye"></i>
+    </button>
+
+    <div class="progress mt-2" style="height: 20px;">
+      <div class="progress-bar bg-info" style="width:100%">100%</div>
+    </div>
+  </div>
+</div><div class="col-md-4">
+  <div class="card-custom p-3">
+    <h5>Certificate 8</h5>
+
+    <!-- Eye Button -->
+    <button class="icon-btn" data-bs-toggle="modal" data-bs-target="#cert1Modal8">
+      <i class="bi bi-eye"></i>
+    </button>
+
+    <div class="progress mt-2" style="height: 20px;">
+      <div class="progress-bar bg-info" style="width:100%">100%</div>
+    </div>
+  </div>
+</div><div class="col-md-4">
+  <div class="card-custom p-3">
+    <h5>Certificate 9</h5>
+
+    <!-- Eye Button -->
+    <button class="icon-btn" data-bs-toggle="modal" data-bs-target="#cert1Modal9">
+      <i class="bi bi-eye"></i>
+    </button>
+
+    <div class="progress mt-2" style="height: 20px;">
+      <div class="progress-bar bg-info" style="width:100%">100%</div>
+    </div>
+  </div>
+</div>
+<!-- Add more certificates similarly -->
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="container section">
+<h2 class="section-title">Contact Me</h2>
+<div class="card-custom">
+<form id="contactForm">
+<div class="mb-3">
+<input type="text" class="form-control" placeholder="Your Name">
+</div>
+<div class="mb-3">
+<input type="email" class="form-control" placeholder="Your Email">
+</div>
+<div class="mb-3">
+<textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+</div>
+<button type="submit"class="btn btn-custom">Send Message</button>
+<p id="successMsg" class="mt-3 text-success fw-bold" style="display:none;">
+✅ Message Sent Successfully!
+</p>
+</form>
+</div>
+</section>
+
+<footer>
+© 2026 DINESHKUMAR C | All Rights Reserved
+</footer>
+
+<!-- Scripts -->
+<script>
+const text = "Java Developer | Web Developer | Problem Solver";
+let i = 0;
+function typing() {
+if (i < text.length) {
+document.getElementById("typing").innerHTML += text.charAt(i);
+i++;
+setTimeout(typing, 50);
+}}
+typing();
+
+document.getElementById("brandName").addEventListener("click", function() {
+this.classList.toggle("active");
+});
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault(); // Stop page refresh
+
+    // Show success message
+    document.getElementById("successMsg").style.display = "block";
+
+    // Clear form
+    this.reset();
+
+    // Hide message after 3 seconds (optional)
+    setTimeout(function() {
+        document.getElementById("successMsg").style.display = "none";
+    }, 3000);
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Certificate 1 Modal -->
+<div class="modal fade" id="cert1Modal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+      
+      <div class="modal-header">
+        <h5 class="modal-title">Certificate 1</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <img src="intern.jpg" class="img-fluid" alt="Certificate 1">
+      </div>
+
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="cert1Modal2" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+      
+      <div class="modal-header">
+        <h5 class="modal-title">Certificate 2</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <img src="certificate2.png" class="img-fluid" alt="Certificate 1">
+      </div>
+
+    </div>
+  </div>
+</div><div class="modal fade" id="cert1Modal3" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+      
+      <div class="modal-header">
+        <h5 class="modal-title">Certificate 3</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <img src="certificate3.png" class="img-fluid" alt="Certificate 1">
+      </div>
+
+    </div>
+  </div>
+</div><div class="modal fade" id="cert1Modal4" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+      
+      <div class="modal-header">
+        <h5 class="modal-title">Certificate 4</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <img src="certificate7.png" class="img-fluid" alt="Certificate 1">
+      </div>
+
+    </div>
+  </div>
+</div><div class="modal fade" id="cert1Modal5" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+      
+      <div class="modal-header">
+        <h5 class="modal-title">Certificate 5</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <img src="certificate5.png" class="img-fluid" alt="Certificate 1">
+      </div>
+
+    </div>
+  </div>
+</div><div class="modal fade" id="cert1Modal6" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+      
+      <div class="modal-header">
+        <h5 class="modal-title">Certificate 6</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <img src="certificate6.png" class="img-fluid" alt="Certificate 1">
+      </div>
+
+    </div>
+  </div>
+</div><div class="modal fade" id="cert1Modal7" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+      
+      <div class="modal-header">
+        <h5 class="modal-title">Certificate 7</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <img src="certificate4.png" class="img-fluid" alt="Certificate 1">
+      </div>
+
+    </div>
+  </div>
+</div><div class="modal fade" id="cert1Modal8" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+      
+      <div class="modal-header">
+        <h5 class="modal-title">Certificate 8</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <img src="certificate 1.png" class="img-fluid" alt="Certificate 1">
+      </div>
+
+    </div>
+  </div>
+</div><div class="modal fade" id="cert1Modal9" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content bg-dark text-white">
+      
+      <div class="modal-header">
+        <h5 class="modal-title">Certificate 9</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body text-center">
+        <img src="certificate9.png" class="img-fluid" alt="Certificate 1">
+      </div>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>
